@@ -245,18 +245,14 @@ main p {
    4. PRODUCT SLIDESHOW
 ========================================= */
 
-.slideshow-container, .hat-slide,
+.slideshow-container,
 .w3-section {
-    object-fit: contain !important;
-    object-position: center;
-    height: 100%;
-   
-    /*position: relative;*/
+    position: relative;
 
     width: 100%;
     max-width: 550px;
     aspect-ratio: 4 / 3;
-
+    height: 100%;
     margin: 30px auto;
     overflow: hidden;
 
