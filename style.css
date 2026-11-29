@@ -245,13 +245,13 @@ main p {
    4. PRODUCT SLIDESHOW
 ========================================= */
 
-.slideshow-container,
+.slideshow-container, .hat-slide,
 .w3-section {
-    background-size: contain;      /* Fits the entire image inside the box */
-    background-repeat: no-repeat;  /* Prevents the image from repeating in empty space */
-    background-position: center; 
+    object-fit: contain !important;
+    object-position: center;
+    height: 100%;
    
-    position: relative;
+    /*position: relative;*/
 
     width: 100%;
     max-width: 550px;
