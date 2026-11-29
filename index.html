@@ -8,6 +8,15 @@
     <title>My Creative Centre | MCC</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS adjustment -->
+    <style>
+        /* Display the complete hat image without cropping */
+        .slideshow-container .hat-slide {
+            object-fit: contain !important;
+            object-position: center;
+        }
+    </style>
 </head>
 
 <body>
@@ -70,17 +79,18 @@
                 <img
                     class="mySlides"
                     src="wrist_ai.jpeg"
-                    alt="wrist_ai.jpeg"
+                    alt="MCC wrist design"
                 >
 
                 <img
                     class="mySlides"
                     src="new_look_mum_ai.jpeg"
-                    alt="new_look_mum_ai.jpeg"
+                    alt="MCC new look design"
                 >
 
+                <!-- Hat image: full image displayed without cropping -->
                 <img
-                    class="mySlides"
+                    class="mySlides hat-slide"
                     src="hat_ai.jpeg"
                     alt="MCC hat design"
                 >
@@ -88,15 +98,14 @@
                 <img
                     class="mySlides"
                     src="grey_it_is_me_ai.jpeg"
-                    alt="grey_it_is_me_ai.jpeg"
+                    alt="Grey IT IS ME design"
                 >
 
                 <img
                     class="mySlides"
                     src="Dreams_ai.jpeg"
-                    alt="Dream_ai.jpeg"
+                    alt="MCC Dreams design"
                 >
-
 
             </div>
         </section>
@@ -238,12 +247,17 @@
             <h2>Contact Us</h2>
 
             <p class="contact-info">Visit us at.</p>
-            
+
             <p>
                 <strong>Address:</strong>
                 10 Rosenow Street Somerset west
             </p>
-            <p><strong>IG:</strong><a href="https://www.instagram.com/my.creative.centre?evlk=MXNmMGlpOHVjazR3cg=="> Link here</a></p>
+
+            <p>
+                <strong>IG:</strong>
+                <a href="https://www.instagram.com/my.creative.centre?evlk=MXNmMGlpOHVjazR3cg==">Link here</a>
+            </p>
+
             <p>
                 <strong>Phone:</strong>
                 <a href="tel:+1234567890">0766001331</a>
