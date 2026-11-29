@@ -247,6 +247,10 @@ main p {
 
 .slideshow-container,
 .w3-section {
+    background-size: contain;      /* Fits the entire image inside the box */
+    background-repeat: no-repeat;  /* Prevents the image from repeating in empty space */
+    background-position: center; 
+   
     position: relative;
 
     width: 100%;
