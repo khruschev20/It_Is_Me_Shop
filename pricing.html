@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pricing | My Creative Centre</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS for the pricing page -->
+    <style>
+
+        .pricing-page {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+
+        .pricing-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .pricing-heading h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .pricing-heading p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        /* Product grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 25px;
+        }
+
+        /* Individual product cards */
+        .product-card {
+            background: #ffffff;
+            color: #222222;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Product image container */
+        .product-image-container {
+            width: 100%;
+            height: 250px;
+            padding: 15px;
+            background: #f4f4f4;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Display the complete product image */
+        .product-image {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            object-position: center;
+        }
+
+        /* Product information */
+        .product-details {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .product-details h2 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .product-description {
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+
+        .product-price {
+            font-size: 1.4rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        /* Enquiry button */
+        .product-button {
+            display: inline-block;
+            background: #222222;
+            color: #ffffff;
+            padding: 11px 22px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: background 0.3s ease;
+        }
+
+        .product-button:hover {
+            background: #555555;
+        }
+
+        /* Pricing page contact section */
+        .pricing-contact {
+            text-align: center;
+            margin-top: 55px;
+            padding: 35px 20px;
+            background: #eeeeee;
+            color: #222222;
+            border-radius: 12px;
+        }
+
+        .pricing-contact h2 {
+            margin-bottom: 12px;
+        }
+
+        .pricing-contact p {
+            margin-bottom: 20px;
+        }
+
+        /* Responsive layout */
+        @media (max-width: 900px) {
+            .product-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 600px) {
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .pricing-heading h1 {
+                font-size: 2rem;
+            }
+
+            .product-image-container {
+                height: 230px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header and navigation -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="index.html#home" class="brand">
+                <div class="brand-icon" aria-hidden="true"></div>
+                My<span>Creative Centre</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html#home" class="nav-link">Home</a>
+                <a href="index.html#gallery" class="nav-link">Gallery</a>
+                <a href="pricing.html" class="nav-link active"
+                   aria-current="page">Pricing</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Main pricing content -->
+    <main class="pricing-page">
+
+        <section class="pricing-heading">
+
+            <h1>MCC Collection & Pricing</h1>
+
+            <p>
+                Explore the My Creative Centre collection.
+                Each design represents creativity, individuality
+                and the importance of mental health awareness.
+            </p>
+
+        </section>
+
+        <!-- Product catalogue -->
+        <section class="product-grid" aria-label="MCC products">
+
+            <!-- Hoodie -->
+            <article class="product-card">
+
+                <div class="product-image-container">
+                    <img
+                        src="It is mcc hoodie.png"
+                        alt="IT IS MCC hoodie"
+                        class="product-image"
+                    >
+                </div>
+
+                <div class="product-details">
+                    <h2>IT IS MCC Hoodie</h2>
+
+                    <p class="product-description">
+                        Show your individuality with the IT IS MCC design.
+                    </p>
+
+                    <p class="product-price">R___</p>
+
+                    <a href="index.html#contact" class="product-button">
+                        Enquire Now
+                    </a>
+                </div>
+
+            </article>
+
+            <!-- Black shoe -->
+            <article class="product-card">
+
+                <div class="product-image-container">
+                    <img
+                        src="black shoe mcc pic.jpeg"
+                        alt="Black MCC shoe design"
+                        class="product-image"
+                    >
+                </div>
+
+                <div class="product-details">
+                    <h2>Black MCC Shoes</h2>
+
+                    <p class="product-description">
+                        A unique black shoe design from MCC.
+                    </p>
+
+                    <p class="product-price">R___</p>
+
+                    <a href="index.html#contact" class="product-button">
+                        Enquire Now
+                    </a>
+                </div>
+
+            </article>
+
+            <!-- White shoe -->
+            <article class="product-card">
+
+                <div class="product-image-container">
+                    <img
+                        src="white shoe mmc pic.jpeg"
+                        alt="White MCC shoe design"
+                        class="product-image"
+                    >
+                </div>
+
+                <div class="product-details">
+                    <h2>White MCC Shoes</h2>
+
+                    <p class="product-description">
+                        A clean white shoe design from MCC.
+                    </p>
+
+                    <p class="product-price">R___</p>
+
+                    <a href="index.html#contact" class="product-button">
+                        Enquire Now
+                    </a>
+                </div>
+
+            </article>
+
+            <!-- Wrist design -->
+            <article class="product-card">
+
+                <div class="product-image-container">
+                    <img
+                        src="wrist_ai.jpeg"
+                        alt="MCC wrist design"
+                        class="product-image"
+                    >
+                </div>
+
+                <div class="product-details">
+                    <h2>MCC Wrist Design</h2>
+
+                    <p class="product-description">
+                        A creative MCC design for everyday expression.
+                    </p>
+
+                    <p class="product-price">R___</p>
+
+                    <a href="index.html#contact" class="product-button">
+                        Enquire Now
+                    </a>
+                </div>
+
+            </article>
+
+            <!-- New look Mum -->
+            <article class="product-card">
+
+                <div class="product-image-container">
+                    <img
+                        src="new_look_mum_ai.jpeg"
+                        alt="MCC New Look Mum design"
+                        class="product-image"
+                    >
+                </div>
+
+                <div class="product-details">
+                    <h2>New Look Mum</h2>
+
+                    <p class="product-description">
+                        A special creative design from the MCC collection.
+                    </p>
+
+                    <p class="product-price">R___</p>
+
+                    <a href="index.html#contact" class="product-button">
+                        Enquire Now
+                    </a>
+                </div>
+
+            </article>
+
+            <!-- Hat -->
+            <article class="product-card">
+
+                <div class="product-image-container">
+                    <img
+                        src="hat_ai.jpeg"
+                        alt="MCC hat design"
+                        class="product-image"
+                    >
+                </div>
+
+                <div class="product-details">
+                    <h2>MCC Hat</h2>
+
+                    <p class="product-description">
+                        Complete your look with the MCC hat design.
+                    </p>
+
+                    <p class="product-price">R___</p>
+
+                    <a href="index.html#contact" class="product-button">
+                        Enquire Now
+                    </a>
+                </div>
+
+            </article>
+
+            <!-- Grey IT IS ME -->
+            <article class="product-card">
+
+                <div class="product-image-container">
+                    <img
+                        src="grey_it_is_me_ai.jpeg"
+                        alt="Grey IT IS ME MCC design"
+                        class="product-image"
+                    >
+                </div>
+
+                <div class="product-details">
+                    <h2>Grey IT IS ME</h2>
+
+                    <p class="product-description">
+                        Express yourself and celebrate your individuality.
+                    </p>
+
+                    <p class="product-price">R___</p>
+
+                    <a href="index.html#contact" class="product-button">
+                        Enquire Now
+                    </a>
+                </div>
+
+            </article>
+
+            <!-- Dreams -->
+            <article class="product-card">
+
+                <div class="product-image-container">
+                    <img
+                        src="Dreams_ai.jpeg"
+                        alt="MCC Dreams design"
+                        class="product-image"
+                    >
+                </div>
+
+                <div class="product-details">
+                    <h2>Dreams Collection</h2>
+
+                    <p class="product-description">
+                        A design inspired by creativity, hope and possibility.
+                    </p>
+
+                    <p class="product-price">R___</p>
+
+                    <a href="index.html#contact" class="product-button">
+                        Enquire Now
+                    </a>
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- Contact section -->
+        <section class="pricing-contact">
+
+            <h2>Interested in an MCC Product?</h2>
+
+            <p>
+                Contact us for product enquiries, pricing,
+                availability and orders.
+            </p>
+
+            <a href="index.html#contact" class="product-button">
+                Contact MCC
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p class="contact-info">
+            &copy; MCC - My Creative Centre
+        </p>
+    </footer>
+
+</body>
+</html>
